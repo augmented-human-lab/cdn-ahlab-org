@@ -1,0 +1,40 @@
+{
+  "slug": "aishwarya-jayagopal",
+  "name": "Aishwarya Jayagopal",
+  "email": "aishwarya@ahlab.org",
+  "role": "PhD Candidate",
+  "section": "Alumni",
+  "ahlab_stints": [
+    {
+      "role": "PhD Candidate",
+      "start": "2025",
+      "end": "2026"
+    }
+  ],
+  "profile_image": "https://cdn.ahlab.org/media/site/people/aishwarya-jayagopal/aishwarya-jayagopal.jpg",
+  "bio": "Aishwarya Jayagopal was a PhD candidate at the School of Computing, National University of Singapore, co-advised by Dr. Vaibhav Rajan and Assoc. Prof. Suranga Nanayakkara. Her research sits at the intersection of AI and healthcare, building treatment recommendation systems for data-scarce settings with applications in precision oncology.",
+  "external_links": [],
+  "projects": [],
+  "publications": [],
+  "career": [
+    {
+      "org": "",
+      "role": "",
+      "period": ""
+    },
+    {
+      "org": "AHL",
+      "role": "",
+      "period": ""
+    },
+    {
+      "org": "",
+      "role": "",
+      "period": ""
+    }
+  ],
+  "linkedin": "",
+  "github": "",
+  "featured_project": "",
+  "google_scholar": ""
+}

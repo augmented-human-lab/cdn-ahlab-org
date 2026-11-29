@@ -2,11 +2,11 @@
   "slug": "ibnu-taimiyyah-bin-adam",
   "name": "Ibnu Taimiyyah Bin Adam",
   "email": "ibnu@ahlab.org",
-  "role": "Engineer",
+  "role": "Research Engineer",
   "section": "Current",
   "ahlab_stints": [
     {
-      "role": "Engineer",
+      "role": "Research Engineer",
       "start": "2026-11",
       "end": ""
     }
@@ -24,7 +24,7 @@
     },
     {
       "org": "AHL",
-      "role": "Engineer",
+      "role": "Research Engineer",
       "period": "",
       "current": true
     },

@@ -1,0 +1,41 @@
+{
+  "slug": "ibnu-taimiyyah-bin-adam",
+  "name": "Ibnu Taimiyyah Bin Adam",
+  "email": "ibnu@ahlab.org",
+  "role": "Engineer",
+  "section": "Current",
+  "ahlab_stints": [
+    {
+      "role": "Engineer",
+      "start": "2026-11",
+      "end": ""
+    }
+  ],
+  "profile_image": "https://cdn.ahlab.org/media/site/people/ibnu-taimiyyah-bin-adam/ibnu-taimiyyah-bin-adam.jpg",
+  "bio": "Ibnu is a Research Engineer at the Augmented Human Lab at the National University of Singapore (NUS). He received a BComp in Computer Science with a second major in Mathematics from NUS in 2026, where he specialized in machine learning, algorithms, and theory. His interests lie in developing human-centered AI systems with real positive impact. In his free time, he enjoys playing sports, hiking, and reading.",
+  "external_links": [],
+  "projects": [],
+  "publications": [],
+  "career": [
+    {
+      "org": "National University of Singapore",
+      "role": "Undergraduate Student",
+      "period": ""
+    },
+    {
+      "org": "AHL",
+      "role": "Engineer",
+      "period": "",
+      "current": true
+    },
+    {
+      "org": "",
+      "role": "",
+      "period": ""
+    }
+  ],
+  "linkedin": "https://www.linkedin.com/in/ibnu-taimiyyah",
+  "github": "https://github.com/ibnu2651",
+  "featured_project": "",
+  "google_scholar": ""
+}
